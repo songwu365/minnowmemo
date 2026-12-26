@@ -1,0 +1,50 @@
+{
+  "name": "dsh-minnow-memo",
+  "version": "1.2.0",
+  "description": "MinnowMemo (小鱼内参): turn fuzzy intent into an executable, acceptance-ready engineering brief, then verify the delivered work.",
+  "homepage": "https://github.com/songwu365/minnowmemo#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/songwu365/minnowmemo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/songwu365/minnowmemo/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-preset",
+    "requirements-engineering",
+    "acceptance-testing",
+    "minnowmemo"
+  ],
+  "contributors": [
+    "songwu365 — original idea, Chinese name and acceptance requirements",
+    "DeepSeek Ada — engineering, verification and acceptance report"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "README.md",
+    "CREDITS.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "examples",
+    "tests"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
