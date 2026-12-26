@@ -311,10 +311,12 @@ check('documentation explains use, design, outputs, and limits', () => {
   const license = read('LICENSE')
   assert.ok(license.startsWith('MIT License'))
   assert.ok(license.includes('Copyright (c) 2026 songwu365'))
+  assert.equal(JSON.parse(read('index.json')).format, 1)
   for (const rel of [
     'README.md',
     'CREDITS.md',
     'LICENSE',
+    'index.json',
     'docs/设计说明.md',
     'docs/验证摘要.md',
     'examples/示例-从想法到验收.md',

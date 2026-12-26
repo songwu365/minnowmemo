@@ -99,6 +99,15 @@ dsh plugin --profile <your-profile> add git+https://github.com/songwu365/minnowm
 
 Enable **MinnowMemo** if it is not enabled, then start a **new session** and choose **小鱼内参** as the Agent/preset.
 
+### From a DSH plugin index
+
+This repository also ships a format-1 DSH plugin index at its root. Turn on **Custom plugin indexes** under **Plugins → Experimental plugins**, open the **Discover** tab, and add either source:
+
+- Git repository: `git+https://github.com/songwu365/minnowmemo.git`
+- Direct JSON: `https://raw.githubusercontent.com/songwu365/minnowmemo/main/index.json`
+
+Then search for **MinnowMemo** and install it from the index. The index describes `dsh-minnow-memo@1.2.0` pinned to the public release commit.
+
 ## Use
 
 1. Start a new DSH session and choose **小鱼内参**.
@@ -135,6 +144,7 @@ Default artifacts:
 | [examples/示例-从想法到验收.md](examples/示例-从想法到验收.md) | A fictional-but-concrete walkthrough from a vague idea to an acceptance report |
 | [CREDITS.md](CREDITS.md) | Who contributed what |
 | [LICENSE](LICENSE) | MIT license |
+| [index.json](index.json) | Format-1 DSH plugin index for Discover / custom plugin indexes |
 | [locale/en.json](locale/en.json), [locale/zh.json](locale/zh.json) | English and Chinese display metadata |
 | [tests/validate.cjs](tests/validate.cjs) | Static validation for the bundle and persona coverage |
 | [icon.svg](icon.svg) | Original icon: a little fish with an acceptance check |
